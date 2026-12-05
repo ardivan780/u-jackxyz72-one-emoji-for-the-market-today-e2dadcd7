@@ -3,7 +3,7 @@
 
 Copies the pre-written entry emoji (entry.txt, next to this file) to the
 grader's output directory as entry.txt. Nothing else runs; nothing is
-written into the repository.
+written into the repository. Copy-only: the entrypoint never edits, transforms, or generates the entry.
 """
 
 import os
